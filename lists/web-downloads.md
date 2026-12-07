@@ -8,3 +8,4 @@
 | 6   | unigetui                                                           | https://github.com/Devolutions/UniGetUI                                                       | GitHub                      |
 | 7   | workbuddy                                                          | https://www.workbuddy.cn                                                                      |    官网                      |
 | 8   | Tools3000                                                          | https://github.com/yuan278501381/Tools3000                                                    |    GitHub                    |
+|9    | 图吧工具箱                                                          |     https://www.tbtool.cn/                                                              |   官网                           |
